@@ -1,0 +1,23 @@
+{
+  "agricultores": [
+    {
+      "id": 1,
+      "cedula": "12345678",
+      "nombre": "Juan Pérez Gómez",
+      "area": 5.5,
+      "cultivo": "Papa Criolla",
+      "inversion": 15000.00,
+      "fecha": "2024-02-15",
+      "ubicacion_cultivo": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-75.123, 4.567],
+          [-75.124, 4.567],
+          [-75.124, 4.568],
+          [-75.123, 4.568],
+          [-75.123, 4.567]
+        ]]
+        
+      }
+    }
+  ]}
